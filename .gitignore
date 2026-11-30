@@ -1,2 +1,7 @@
+# Database directories
 todo_data/
 shorturl_data/
+
+# SQLite databases
+*.db
+*.db-journal
